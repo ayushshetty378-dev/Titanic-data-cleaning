@@ -1,5 +1,5 @@
 # Mini Project 1 - Titanic Survival Prediction: Data Cleaning
-
+# Phase 1: Data Cleaning
 ## Run
 1.Download train.csv from https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv and save it as train.csv next to titanic.py
    ```
