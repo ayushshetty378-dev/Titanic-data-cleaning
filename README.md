@@ -6,7 +6,7 @@ This project uses Machine Learning to predict whether a Titanic passenger would 
 The project started with data cleaning and exploratory data analysis and was upgraded into a complete ML prediction web application using Streamlit.
 
 ## Live Demo
-[Open Titanic Survival Prediction Website](YOUR_STREAMLIT_URL)
+https://survivaliq.streamlit.app/
 
 ## Technologies Used
 - Python
